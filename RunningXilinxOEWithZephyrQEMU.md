@@ -6,7 +6,9 @@ As of Zephyr SDK 0.13.1, `sysroots/x86_64-pokysdk-linux/usr/bin/qemu-system-xili
 
 https://github.com/zephyrproject-rtos/sdk-ng/pull/404 was submitted to upgrade Zephyr's version to that of PetaLinux 2021.1. It's merged as of now and intended to be included in Zephyr SDK 0.13.2. With it, it's possible to run Zephyr's `qemu-system-xilinx-aarch64` against OE's `qemu-system-microblazeel` successfully, the image boots.
 
-Further patch https://github.com/zephyrproject-rtos/sdk-ng/pull/406 was posted to add `qemu-system-xilinx-microblazeel` to Zephyr SDK. With it, it's possible to run a complete OpenAMP image with just Zephyr SDK (e.g., it would be possible to provide test/sample images for download (e.g. from CI), and let people to run them with just Zephyr SDK tools, which is more cross-vendor, without requiring huge vendor-specific downloads).
+Further patch https://github.com/zephyrproject-rtos/sdk-ng/pull/406 (merged as of now too) was posted to add `qemu-system-xilinx-microblazeel` to Zephyr SDK. With it, it's possible to run a complete OpenAMP image with just Zephyr SDK (e.g., it would be possible to provide test/sample images for download (e.g. from CI), and let people to run them with just Zephyr SDK tools, which is more cross-vendor, without requiring huge vendor-specific downloads).
+
+The described changes should be available in Zephyr SDK 0.13.2 (or 0.14).
 
 The actual script to run the image is along the lines:
 
